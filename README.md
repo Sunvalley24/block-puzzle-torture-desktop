@@ -70,4 +70,4 @@ Feel free to open an issue in this repository with your OS/device and what happe
 
 ### Credits & Attribution
 * **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com)
-* **Desktop & Android Packaging:** Made by Sunvalley24
+* **Desktop & Android Packaging:** Made by [Sunvalley24](https://github.com/Sunvalley24)
