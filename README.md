@@ -1,6 +1,8 @@
-# 🧩 Block Puzzle Torture — Desktop Edition
+# 🧩 Block Puzzle Torture — Multi-Platform Edition
 
-An offline, cross-platform desktop wrapper of the HTML5 **Block Puzzle Torture** game built with [Electron](https://electronjs.org).
+Fit the cute, oversized blocks into the grid using your trusty pair of scissors. Just don't mind the screaming.
+
+An offline desktop and mobile wrapper of the HTML5 **Block Puzzle Torture** game built with [Electron](https://electronjs.org) (Desktop) and packaged for Android.
 
 <p align="center">
   <img src="og.png" alt="Block Puzzle Torture Banner" width="600" />
@@ -8,60 +10,64 @@ An offline, cross-platform desktop wrapper of the HTML5 **Block Puzzle Torture**
 
 > **⚠️ Content Warning (Recommended 13+):** Despite the bright, toy-like visuals, this game features cartoon gore, blood, and distressed character reactions. Not recommended for young children.
 
-## 🎬 Gameplay Preview
+---
+
+### 🎬 Gameplay Preview
 
 <p align="center">
   <img src="gameplay.gif" alt="Block Puzzle Torture Gameplay" width="500" />
 </p>
 
-## Downloads
+---
 
-Grab the latest pre-built package for your platform from the **[Releases](https://github.com)** page (no Node.js or extra setup required):
+### 🎮 How to Play
+* **Drag & Drop:** Move blocks onto the grid.
+* **Slice:** Use your scissors to cut pieces down to size when they don't fit.
+* **Clean Up:** Dispose of any leftover scraps to clear the board.
 
-* <img src="https://icons8.com" width="16" height="16" /> **Windows (64-bit):** `BlockPuzzle-Windows-x64.zip`
-* <img src="https://icons8.com" width="16" height="16" /> **Windows (ARM64):** `BlockPuzzle-Windows-arm64.zip`
-* <img src="https://icons8.com" width="16" height="16" /> **macOS (Apple Silicon & Intel):** `BlockPuzzle-macOS-universal.zip`
-* <img src="https://icons8.com" width="16" height="16" /> **Linux (64-bit):** `BlockPuzzle-Linux-x64.zip`
-* <img src="https://icons8.com" width="16" height="16" /> **Linux (ARM64 / Raspberry Pi):** `BlockPuzzle-Linux-arm64.zip`
+---
 
-## How to Run
+### 📦 Downloads & Installation
 
-### <img src="https://icons8.com" width="18" height="18" /> Windows
-1. Extract `BlockPuzzle-Windows-x64.zip` (or the ARM64 zip).
-2. Double-click `BlockPuzzle.exe` (keep it inside the extracted folder with its `.dll` and `resources` files).
-3. If Windows SmartScreen pops up, click **More info** → **Run anyway**.
+Grab the latest pre-built package for your device from the **[Releases](https://github.com)** page:
 
-### <img src="https://icons8.com" width="18" height="18" /> macOS
-1. Extract `BlockPuzzle-macOS-universal.zip`.
-2. Right-click `BlockPuzzle.app` → **Open** (needed the first time for unsigned apps).
+* <img src="https://wikimedia.org" width="18" height="18" /> **Windows** (`BlockPuzzle-Windows-x64.zip` / `BlockPuzzle-Windows-arm64.zip`)
+  * Extract the zip folder and double-click `BlockPuzzle.exe` *(keep it inside the extracted folder with its `.dll` and `resources` files)*.
+  * *Note: If Windows SmartScreen pops up, click **More info** → **Run anyway**.*
 
-### <img src="https://icons8.com" width="18" height="18" /> Linux (Native)
-1. Extract `BlockPuzzle-Linux-x64.zip` (or the ARM64 zip).
-2. Open a terminal inside the extracted folder and run:
-   ```bash
-   chmod +x BlockPuzzle
-   ./BlockPuzzle --no-sandbox
-   ```
+* <img src="https://wikimedia.org" width="18" height="18" /> **macOS** (`BlockPuzzle-macOS-universal.zip`)
+  * Extract the zip and move `BlockPuzzle.app` to your Applications folder.
+  * *Note: Because this is an indie build without an Apple Developer signature, macOS may block it on first launch. To open it, **Right-Click (or Control-Click)** the app and select **Open**, or run `xattr -cr /path/to/BlockPuzzle.app` in Terminal.*
 
-### <img src="https://icons8.com" width="18" height="18" /> Linux (via Wine)
-If running the Windows `.exe` under Wine:
-```bash
-wine BlockPuzzle.exe --no-sandbox
-```
+* <img src="https://wikimedia.org" width="18" height="18" /> **Linux** (`BlockPuzzle-Linux-x64.zip` / `BlockPuzzle-Linux-arm64.zip`)
+  * Extract the archive, open your terminal inside that folder, and make the file executable before running:
+    ```bash
+    chmod +x BlockPuzzle
+    ./BlockPuzzle --no-sandbox
+    ```
+  * *(Tip: If running the Windows `.exe` via Wine, use `wine BlockPuzzle.exe --no-sandbox`.)*
 
-### 🌐 Browser / Offline Fallback (Any Platform)
-Download the source code ZIP, extract it, and double-click `index.html` to play directly in any modern web browser.
+* <img src="https://wikimedia.org" width="18" height="18" /> **Android** (`BlockPuzzle.apk`)
+  * Download the `.apk` file onto your Android phone or tablet and tap it to install.
+  * *Note: If prompted by your browser or file manager, enable **"Install from unknown sources"** and tap **Install anyway** if Google Play Protect shows an unrecognized developer notice.*
 
-## Building From Source
+* **🌐 Browser / Offline Fallback (Any Platform)**
+  * Download the source code ZIP, extract it, and double-click `index.html` to play directly in any modern web browser.
+
+---
+
+### 🛠️ Building From Source
 
 ```bash
 npm install
 npx electron .
 ```
 
-## Credits & Attribution
-* **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com)
-* **Desktop Packaging:** Packaged by Sunvalley24 using [Electron](https://electronjs.org)
+---
 
-## License
-The Electron desktop wrapper and build scripts in this repository are licensed under the **MIT License** — feel free to fork or modify them as long as you include credit and the original license notice. Original game code and assets remain the property of their respective creator.
+### 🐛 Found a Bug?
+Feel free to open an issue in this repository with your OS/device and what happened!
+
+### 🙏 Credits & Attribution
+* **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com)
+* **Desktop & Android Packaging:** Packaged by Sunvalley24
