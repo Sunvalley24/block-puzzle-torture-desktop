@@ -1,6 +1,3 @@
-# block-puzzle-torture-desktop
-Standalone desktop edition of Block Puzzle Torture for Windows, macOS, and Linux
-
 # Block Puzzle Torture — Desktop Edition
 
 An offline, cross-platform desktop wrapper of the HTML5 **Block Puzzle Torture** game built with [Electron](https://electronjs.org).
