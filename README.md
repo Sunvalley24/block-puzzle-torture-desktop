@@ -66,8 +66,8 @@ npx electron .
 ---
 
 ### Found a Bug?
-Feel free to open an issue in this repository with your OS/device and what happened!
+Feel free to [open an issue](https://github.com/Sunvalley24/block-puzzle-torture-desktop/issues) in this repository with your OS/device and what happened!
 
 ### Credits & Attribution
-* **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com)
+* **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com/aaffffffffff123-lang/block-puzzle)
 * **Desktop & Android Packaging:** Made by [Sunvalley24](https://github.com/Sunvalley24)
