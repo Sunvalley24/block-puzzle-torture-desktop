@@ -6,6 +6,7 @@ on:
 jobs:
   build:
     strategy:
+      fail-fast: false
       matrix:
         include:
           - os: windows-latest
@@ -40,14 +41,8 @@ jobs:
       - name: Package app
         run: npx @electron/packager . BlockPuzzle --platform=${{ matrix.platform }} --arch=${{ matrix.arch }} --icon=icon.ico --out=dist --overwrite
 
-      - name: Zip output
-        shell: bash
-        run: |
-          cd dist
-          zip -r ../${{ matrix.name }}.zip BlockPuzzle-*
-
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.name }}
-          path: ${{ matrix.name }}.zip
+          path: dist/
