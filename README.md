@@ -8,7 +8,7 @@ An offline desktop and mobile wrapper of the HTML5 **Block Puzzle Torture** game
   <img src="og.png" alt="Block Puzzle Torture Banner" width="600" />
 </p>
 
-> ** Content Warning (Recommended 13+):** Despite the bright, toy-like visuals, this game features cartoon gore, blood, and distressed character reactions. Not recommended for young children.
+> **Content Warning (Recommended 13+):** Despite the bright, toy-like visuals, this game features cartoon gore, blood, and distressed character reactions. Not recommended for young children.
 
 ---
 
