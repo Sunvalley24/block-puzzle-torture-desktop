@@ -62,3 +62,6 @@ npx electron .
 ## Credits & Attribution
 * **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com)
 * **Desktop Packaging:** Packaged by Sunvalley24 using [Electron](https://electronjs.org)
+
+## License
+The Electron desktop wrapper and build scripts in this repository are licensed under the **MIT License** — feel free to fork or modify them as long as you include credit and the original license notice. Original game code and assets remain the property of their respective creator.
