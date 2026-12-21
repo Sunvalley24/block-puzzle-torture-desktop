@@ -1,5 +1,7 @@
 # Block Puzzle Torture — Multi-Platform Edition
 
+(Disclaimer: This was made by ai, if you hate ai generation, then don't download this!!! Play it instead on a unblocked website)
+
 Fit the cute, oversized blocks into the grid using your trusty pair of scissors. Just don't mind the screaming.
 
 An offline desktop and mobile wrapper of the HTML5 **Block Puzzle Torture** game built with [Electron](https://electronjs.org) (Desktop) and packaged for Android.
