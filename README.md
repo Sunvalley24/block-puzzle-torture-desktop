@@ -51,7 +51,7 @@ Grab the latest pre-built package for your device from the **[Releases](https://
   * Download the `.apk` file onto your Android phone or tablet and tap it to install.
   * *Note: If prompted by your browser or file manager, enable **"Install from unknown sources"** and tap **Install anyway** if Google Play Protect shows an unrecognized developer notice.*
 
-* ** Browser / Offline Fallback (Any Platform)**
+* **Browser / Offline Fallback (Any Platform)**
   * Download the source code ZIP, extract it, and double-click `index.html` to play directly in any modern web browser.
 
 ---
