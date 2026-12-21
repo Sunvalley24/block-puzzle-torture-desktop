@@ -3,10 +3,16 @@
 An offline, cross-platform desktop wrapper of the HTML5 **Block Puzzle Torture** game built with [Electron](https://electronjs.org).
 
 <p align="center">
-  <img src="og.png" alt="Block Puzzle Torture" width="600" />
+  <img src="og.png" alt="Block Puzzle Torture Banner" width="600" />
 </p>
 
 > **⚠️ Content Warning (Recommended 13+):** Despite the bright, toy-like visuals, this game features cartoon gore, blood, and distressed character reactions. Not recommended for young children.
+
+## 🎬 Gameplay Preview
+
+<p align="center">
+  <img src="gameplay.gif" alt="Block Puzzle Torture Gameplay" width="500" />
+</p>
 
 ## Downloads
 
@@ -54,5 +60,5 @@ npx electron .
 ```
 
 ## Credits & Attribution
-* **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com/aaffffffffff123-lang/block-puzzle)
+* **Original Game:** [aaffffffffff123-lang/block-puzzle](https://github.com)
 * **Desktop Packaging:** Packaged by Sunvalley24 using [Electron](https://electronjs.org)
